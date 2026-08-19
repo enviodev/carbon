@@ -5228,6 +5228,24 @@ dependencies = [
 ]
 
 [[package]]
+name = "hypersync-backfill-carbon-example"
+version = "1.0.0"
+dependencies = [
+ "carbon-core",
+ "carbon-hypersync-datasource",
+ "carbon-jupiter-swap-decoder",
+ "carbon-pumpfun-decoder",
+ "carbon-rpc-block-crawler-datasource",
+ "env_logger",
+ "solana-client",
+ "solana-commitment-config",
+ "solana-pubkey 3.0.0",
+ "solana-signature",
+ "solana-transaction-status",
+ "tokio",
+]
+
+[[package]]
 name = "hypersync-client-solana"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
